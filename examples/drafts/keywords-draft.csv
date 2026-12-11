@@ -1,0 +1,22 @@
+ad_group,keyword,match_type
+Duplicate customer data,duplicate customer records,phrase
+Duplicate customer data,customer data deduplication,phrase
+Duplicate customer data,merge duplicate customer records,phrase
+Duplicate customer data,remove duplicate records crm,phrase
+Duplicate customer data,fix duplicate customer data,phrase
+Cleanup plan,customer data cleanup,phrase
+Cleanup plan,data cleanup plan,phrase
+Cleanup plan,data cleanup checklist,phrase
+Cleanup plan,free customer data cleanup guide,phrase
+Cleanup plan,deduplication best practices,phrase
+Reports don't match,single customer view,phrase
+Reports don't match,customer data quality,phrase
+Reports don't match,inconsistent customer data,phrase
+Reports don't match,incomplete customer data,phrase
+Data quality platform,data quality platform,exact
+Data quality platform,data quality software,phrase
+Data quality platform,enterprise data quality software,phrase
+Data quality platform,data quality monitoring,phrase
+Industry,retail customer data quality,phrase
+Industry,banking customer data cleanup,phrase
+Industry,financial services data quality,phrase

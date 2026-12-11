@@ -1,0 +1,45 @@
+channel,ad,field,text
+google-search,RSA-1 Duplicate customer data,headline,Duplicate Customer Records?
+google-search,RSA-1 Duplicate customer data,headline,Merge Duplicates in 30 Days
+google-search,RSA-1 Duplicate customer data,headline,Free Customer Data Playbook
+google-search,RSA-1 Duplicate customer data,headline,"One Customer, One Record"
+google-search,RSA-1 Duplicate customer data,headline,Find and Merge Duplicates
+google-search,RSA-1 Duplicate customer data,headline,Keep Duplicates From Returning
+google-search,RSA-1 Duplicate customer data,headline,Cut Data Cleanup Time by 40%
+google-search,RSA-1 Duplicate customer data,headline,Built for Data Leaders
+google-search,RSA-1 Duplicate customer data,headline,Get the Free Cleanup Playbook
+google-search,RSA-1 Duplicate customer data,headline,Reports That Finally Match
+google-search,RSA-1 Duplicate customer data,description,"Find, merge and stop duplicate customer records with a free 30-day cleanup plan."
+google-search,RSA-1 Duplicate customer data,description,"Match rules, a safe merge order and a checklist for your team. Free playbook."
+google-search,RSA-1 Duplicate customer data,description,Teams spend 30% of their week fixing data. Get the plan to stop the duplicates.
+google-search,RSA-1 Duplicate customer data,description,Customers cut data cleanup time by 40%. Start with the free playbook.
+google-search,RSA-1 Duplicate customer data,path,duplicates
+google-search,RSA-1 Duplicate customer data,path,playbook
+google-search,RSA-2 Cleanup plan,headline,Customer Data Cleanup Plan
+google-search,RSA-2 Cleanup plan,headline,A 30-Day Data Cleanup Plan
+google-search,RSA-2 Cleanup plan,headline,Free Customer Data Playbook
+google-search,RSA-2 Cleanup plan,headline,Data Cleanup Checklist
+google-search,RSA-2 Cleanup plan,headline,Merge Records Without Errors
+google-search,RSA-2 Cleanup plan,headline,Setup in Under Two Weeks
+google-search,RSA-2 Cleanup plan,headline,Cut Data Cleanup Time by 40%
+google-search,RSA-2 Cleanup plan,headline,"One Customer, One Record"
+google-search,RSA-2 Cleanup plan,headline,Built for Data Leaders
+google-search,RSA-2 Cleanup plan,description,A step-by-step plan to clean up customer records in 30 days. Download it free.
+google-search,RSA-2 Cleanup plan,description,Customers cut data cleanup time by 40%. See how in the free cleanup playbook.
+google-search,RSA-2 Cleanup plan,description,"Measure, match, merge and monitor. Get the free Customer Data Cleanup Playbook."
+google-search,RSA-2 Cleanup plan,path,data-cleanup
+google-search,RSA-2 Cleanup plan,path,playbook
+linkedin,LI-A question,intro_text,"Is the same customer in your CRM five times? Get the free 30-day plan to find, merge and stop duplicate records."
+linkedin,LI-A question,headline,"One customer, five records?"
+linkedin,LI-B time promise,intro_text,"Clean up duplicate customer records in 30 days. The free playbook gives you match rules, a safe merge order and a checklist."
+linkedin,LI-B time promise,headline,Merge duplicate customer records in 30 days
+meta,Meta-R1 retargeting,primary_text,Still merging duplicate records by hand? The free Customer Data Cleanup Playbook has a 30-day plan.
+meta,Meta-R1 retargeting,headline,Get the cleanup playbook
+email,Email-1 target accounts,subject,"Your 30-day plan, and a faster way to start"
+email,Email-1 target accounts,preheader,Walk through your duplicate records with a data specialist.
+email,Email-1 target accounts,body,"Hi {first name}, thanks for downloading the Customer Data Cleanup Playbook. Week one is about measuring how many duplicate records you have. A data specialist can do that step with you on your own data, show how other teams set their match rules, and answer questions about your systems. Customers cut data cleanup time by 40%, and setup takes under two weeks. The playbook stays in your inbox if you'd rather start on your own."
+email,Email-1 target accounts,cta,Book your demo
+email,Email-2 webinar,subject,How a regional bank cleaned up its records
+email,Email-2 webinar,preheader,"30 minutes, on demand: match rules, merge order and who owns it now."
+email,Email-2 webinar,body,"Hi {first name}, the playbook gives you the plan. This webinar shows it working. A regional bank's data lead walks through how they found their duplicate customer records, agreed on match rules with finance and marketing, and merged records without breaking month-end reports. Teams spend 30% of their week fixing data. This is how one team got that time back."
+email,Email-2 webinar,cta,Watch the webinar
