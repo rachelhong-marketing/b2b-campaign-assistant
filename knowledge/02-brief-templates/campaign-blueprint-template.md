@@ -23,7 +23,7 @@ Segments, personas (and their role in the deal), ABM tiers, exclusions.
 
 ## Theme and why it works
 
-The assumption it challenges, the evidence, and how it passed the three tests.
+The buyer problem it speaks to, the evidence, and how it was checked.
 
 ## Messaging pillars
 

@@ -32,7 +32,7 @@
 
 ## Theme and why it works
 
-Buyers treat duplicate records as a one-time cleanup project, and in 11 of 18 win/loss interviews the duplicates came back. This theme challenges that assumption. It matches the brand's 2026 direction (from cleanup project to habit) and the one position no competitor owns. It passed all three tests in the theme options: cross-channel, ownable and audience-specific.
+Buyers treat duplicate records as a one-time cleanup project, and in 11 of 18 win/loss interviews the duplicates came back. This theme speaks to that problem. It matches the brand's 2026 direction (from cleanup project to habit) and the one position no competitor owns. It was the best-supported option in the theme review: evidence, proof, audience, channels and competitors.
 
 ## Messaging pillars
 

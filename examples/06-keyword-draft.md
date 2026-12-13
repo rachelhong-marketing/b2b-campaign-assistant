@@ -1,6 +1,6 @@
 # Example output: keyword draft
 
-> What the campaign assistant returns for "Brainstorm keywords for the Q3 Clean Customer Data search campaign." Made-up campaign. Built from the core brief draft (message, pain points, industries) and the playbook abstract. The files are [`drafts/keywords-draft.csv`](drafts/keywords-draft.csv) and [`drafts/negative-keywords-draft.csv`](drafts/negative-keywords-draft.csv), ready to check or upload.
+> What the campaign assistant returns for "Draft keywords for the Q3 Clean Customer Data search campaign." Made-up campaign. Built from the core brief draft (message, pain points, industries) and the playbook abstract. The files are [`drafts/keywords-draft.csv`](drafts/keywords-draft.csv) and [`drafts/negative-keywords-draft.csv`](drafts/negative-keywords-draft.csv), ready to check or upload.
 
 ## How the ad groups map to the brief
 

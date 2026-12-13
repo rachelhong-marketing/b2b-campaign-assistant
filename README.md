@@ -4,7 +4,7 @@
 >
 > [1. Position](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) → **2. Plan** → [3. Content](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) → [4. Audit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) → [5. Set up](https://github.com/rachelhong-marketing/b2b-paid-media-planner) → [6. Test](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) → [7. Reach](https://github.com/rachelhong-marketing/b2b-outreach-nurture-agent) → [8. Report](https://github.com/rachelhong-marketing/b2b-campaign-reporting-agent) → [9. Prove](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool)
 
-An AI agent that helps a B2B marketing team plan and build a campaign, from the first idea to launch-ready copy. It brainstorms the campaign theme from your positioning (the Product Marketing Agent's `positioning.json` is the input), brand narrative and customer research, writes the campaign blueprint and the core brief, then drafts the execution briefs, search keywords, landing page, and search, social and email copy. It checks every draft before anyone uses it, and reviews copy and keywords your team already wrote.
+An AI agent that helps a B2B marketing team plan and build a campaign, from the first idea to launch-ready copy. It drafts campaign theme options from your positioning (the Product Marketing Agent's `positioning.json` is the input), brand narrative and customer research, writes the campaign blueprint and the core brief, then drafts the execution briefs, search keywords, landing page, and search, social and email copy. It checks every draft before anyone uses it, and reviews copy and keywords your team already wrote.
 
 It follows a [campaign planning framework](framework/campaign-planning-framework.md) and works from the team's own plans, templates, brand rules, audience criteria and past results, not generic best practice. It runs as a Claude Code skill, with Python checks for anything that has to be exact (budget math, offer dates, character limits, approved claims, keyword rules).
 
@@ -33,7 +33,7 @@ Put these in the `knowledge/` and `rules/` folders. The more of them you have, t
 
 | Output | What it looks like | Example |
 |---|---|---|
-| Campaign theme options | 2 or 3 themes, the research behind each, a recommendation, and an agenda for your team's brainstorm | [01](examples/01-campaign-themes.md) |
+| Campaign theme options | 2 or 3 themes, the research behind each, a recommendation, and the open questions for your team | [01](examples/01-campaign-themes.md) |
 | Campaign blueprint | Goals, audience, theme, messages, offers, channel mix and budget, timeline, measurement | [02](examples/02-campaign-blueprint.md) |
 | Core brief | One page for the channel owners: audience, message, call to action, assets, budgets, owners, dates | [03](examples/03-core-brief-draft.md) |
 | Brief check | A list of problems and open questions on a brief you wrote, and who should answer each | [04](examples/04-core-brief-check.md) |
@@ -55,12 +55,12 @@ A general AI assistant writes fluent drafts but invents numbers and ignores your
 
 | Phase | Step | You ask | You get |
 |---|---|---|---|
-| **Plan** | 1. Campaign themes | "Brainstorm Q3 campaign themes from our plan, brand narrative and research" | 2 or 3 theme options, each tied to the buyer assumption it challenges and the research behind it, scored on three tests, with a recommendation and an agenda for the team's brainstorm |
+| **Plan** | 1. Campaign themes | "Draft Q3 campaign theme options from our plan, brand narrative and research" | 2 or 3 theme options, each tied to the buyer problem it speaks to and the research behind it, checked against the evidence, with a recommendation and the open questions for the team |
 | | 2. Campaign blueprint | "Write the Q3 campaign plan with option 1" | Goals and KPIs, audience priorities, theme, messaging pillars, offers by funnel stage, channel mix and budget, ABM plan, timeline and measurement |
 | | 3. Core brief | "Turn the plan into the core brief" | The one-page hand-off to channel owners: audience, message, CTA, assets, tactics with budgets, owners and dates |
 | | 4. Check a brief | "Check this core brief" | A summary plus open questions: gaps, budget and date conflicts, personas not in the audience file, unapproved claims, and who answers each one |
 | **Brief** | 5. Execution briefs | "Draft the paid search brief" | A brief in your template, with targeting from your audience file and the past learning it applied |
-| **Create** | 6. Keywords | "Brainstorm keywords for the search campaign" | Ad groups mapped to the brief, keywords with match types, and negatives, as a CSV ready to upload |
+| **Create** | 6. Keywords | "Draft keywords for the search campaign" | Ad groups mapped to the brief, keywords with match types, and negatives, as a CSV ready to upload |
 | | 7. Landing page | "Draft the landing page from the playbook abstract" | Page title, headline, what you get, how it works, proof, form and button, written to your template |
 | | 8. Ad and email copy | "Write the search, LinkedIn, Meta and email copy" | Copy within every limit, using approved proof points and past learnings, with a tracking value per ad |
 | **Review** | 9. Copy | "Review this LinkedIn copy" | Score (1-5), what works, what to fix with a rewrite that passes the limits, and risks |
@@ -84,11 +84,11 @@ Every draft in steps 2, 3, 6, 7 and 8 passed the checks below; the check output 
 
 Download the repo, open the folder in Claude Code, and ask:
 
-- "Brainstorm campaign themes for Q3 from the strategy folder."
+- "Draft campaign theme options for Q3 from the strategy folder."
 - "Write the Q3 Clean Customer Data campaign plan with option 1."
 - "Turn the plan into the core brief."
 - "Draft a paid social brief for LinkedIn."
-- "Brainstorm keywords and negatives for the search campaign."
+- "Draft keywords and negatives for the search campaign."
 - "Draft the landing page for the Customer Data Cleanup Playbook."
 - "Write two LinkedIn ads and two nurture emails from the landing page."
 - "Review sample-data/ad-copy-sample.csv."

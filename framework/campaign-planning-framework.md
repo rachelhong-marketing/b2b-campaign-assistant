@@ -1,147 +1,126 @@
 # B2B Campaign Planning Framework
 
-Before thinking about channels or creative, there's a sequencing problem most teams get wrong: they jump to brainstorming campaign themes before they've gathered the right inputs. The result is a theme that's either too narrow (product-led only) or too vague (brand direction without customer grounding).
-
-This is the input-gathering and brainstorm process I use before any campaign theme gets locked.
+A plain order of work for planning a B2B campaign. The idea is simple: gather the inputs first, then choose a theme, then write the plan, then brief the channels. Teams that start with channels or creative often end up with a theme that is either too product-focused or too vague.
 
 ---
 
-## The Right Order
+## The Order of Work
 
 ```
-1. Gather inputs (Product Marketing + Brand Marketing)
+1. Gather inputs (product marketing and brand)
         ↓
-2. Develop campaign theme candidates
+2. Draft 2 or 3 theme options
         ↓
-3. Pressure-test: does it work across channels? Is it ownable?
+3. Check the options against the evidence
         ↓
-4. Align stakeholders in a shared brainstorm session
+4. Agree the theme with the people who own the decision
         ↓
-5. Write the campaign blueprint (the strategy leadership approves)
+5. Write the campaign blueprint
         ↓
-6. Write the core brief (the hand-off to channel owners)
+6. Write the core brief
         ↓
-7. Brief channels (Paid, Content, ABM, Events, Email)
+7. Write the execution briefs for each channel
 ```
 
-The campaign assistant follows this order. Steps 1 to 3 are its theme task, step 5 its campaign plan task, step 6 its core brief task and step 7 its execution brief task. Step 4 stays with people: the assistant prepares the candidates and the questions for the session.
+The campaign assistant covers steps 1 to 3 (theme options), 5 (campaign blueprint), 6 (core brief) and 7 (execution briefs). Step 4 stays with people: the assistant prepares the options and the open questions, and the team decides.
 
 ---
 
-## Step 1: Inputs Before Theme
+## Step 1: Inputs
 
-### Product Marketing Input
-The closest layer to the customer. Before any brainstorm, get answers to:
-- Who is the target audience, and what segment are we prioritizing?
-- What are their actual pain points — not what we assume, but what comes up in customer conversations and win/loss interviews?
-- What is the value proposition, stated as a customer outcome?
-- What are competitors saying? What do they own in the market?
-- What is our differentiated proof point — the thing we can say that they can't?
+### Product marketing inputs
+- Target audience and the segment being prioritized
+- Customer pain points, from customer conversations and win/loss notes
+- The value proposition, stated as a customer outcome
+- What competitors say publicly
+- Proof points that are approved and in date
 
-### Brand Marketing Input
-The strategic narrative layer. Before any brainstorm, get answers to:
-- What is the brand's mission and core pillars?
-- What is the external narrative direction this year?
-- Are there brand guidelines or tone constraints that affect how we show up?
-- What are we trying to shift in how buyers perceive us — not just awareness, but perception?
+### Brand inputs
+- Mission and messaging pillars
+- The external narrative for the year
+- Brand guidelines and tone rules
+- How the company wants to be perceived
 
-Both inputs must be on the table before you start generating theme ideas. Product Marketing without Brand gives you a campaign that's accurate but forgettable. Brand without Product Marketing gives you something that sounds good but doesn't connect to what buyers actually care about.
+Have both on the table before drafting themes. If one is missing, say what the themes will lack.
 
 ---
 
-## Step 2: What Makes a Good Campaign Theme
+## Step 2: Theme options
 
-A campaign theme is not a tagline or a slogan. The test I use:
+Draft 2 or 3 options, not a long list. For each one, write:
 
-**A good theme challenges an assumption the buyer currently holds.**
+- The buyer problem it speaks to
+- The evidence: a research finding, a brand point and an approved proof point
+- How it would change by persona
+- The risks, such as a claim with no proof point
 
-If the theme doesn't shift something — a belief, a mental model, a way of framing a problem — it isn't a theme. It's just a description.
+A theme is the idea the whole campaign is organized around. It is not a tagline.
 
-Three additional tests:
+## Step 3: Check the options
 
-| Test | What to ask |
+Check each option against the evidence you have, then recommend one:
+
+| Check | Question |
 |---|---|
-| **Cross-channel** | Can this theme run in paid social, email, events, ABM, and content — and still feel like one campaign? |
-| **Ownable** | Can you back this theme with product proof points that a competitor couldn't use? |
-| **Audience-specific** | Does it land differently for a CFO vs. a VP of Marketing? Good themes flex. |
+| Evidence | Does research back it, and how often did it come up? |
+| Proof | Is there an approved proof point behind every claim? |
+| Audience | Does it work for the personas in the plan? |
+| Channels | Can it run across the planned channels? |
+| Competitors | Does it say something different from what competitors say? |
+
+## Step 4: Agree the theme
+
+The team that owns the campaign decides. The assistant gives them the recommendation, the other options and the questions only people can answer.
 
 ---
 
-## Step 3: ABM Considerations
+## Account-based marketing (ABM) considerations
 
-If you have an ABM (Account-Based Marketing) team focused on enterprise accounts, they need to be in the room early — not just handed a brief after the theme is set.
-
-ABM requires themes that:
-- Are broad enough to personalize by vertical, account, or persona
-- Have specific enough direction that individual account messaging doesn't drift
-- Support 1:1 or 1:few tactics (custom landing pages, direct mail, personalized sequences) in addition to 1:many paid campaigns
-
-An ABM team briefed after the theme is finalized will often run a parallel track. An ABM team involved in the theme brainstorm will be a multiplier.
+If an ABM team is part of the campaign, involve them before the theme is final. The theme should be broad enough to adapt by industry, account or persona, and specific enough that account-level messaging stays consistent. It should also support one-to-one and one-to-few tactics (custom landing pages, direct mail, personalized sequences) as well as broad paid campaigns.
 
 ---
 
-## Step 4: The Shared Brainstorm Session
+## Step 5: The campaign blueprint
 
-This is where the sequencing pays off. Bring together:
-- Product Marketing
-- Brand Marketing
-- Content
-- Creative / Copywriting
-- ABM
-- Demand Gen / Campaign Manager
-
-Each person comes with their input already processed into theme directions — not raw data. The session goal is to find the intersection: the angle that is customer-grounded (Product Marketing), narratively consistent (Brand), creatively executable (Creative/Copy), and scalable across segments (ABM).
-
-**What makes this session work:**
-- Everyone uses the same framework to evaluate ideas (see the three tests above)
-- No one "presents" their team's preferred theme — everyone builds on each other
-- The output is 2–3 candidate themes with a rationale, not a single "winner" forced in the room
-
-The final theme decision should happen after the session, with a small group, using the cross-channel and ownable tests as the filter.
-
----
-
-## Step 5: The Campaign blueprint
-
-Once the theme is chosen, write the plan leadership signs off on. It answers "why this, for whom, with what, and how will we know it worked":
+Once the theme is chosen, write the plan that leadership approves. It answers "why this, for whom, with what, and how will we know it worked":
 
 - Goals and KPIs, through to pipeline
 - Audience priorities: segments, personas, ABM tiers
-- The theme, the assumption it challenges, and the evidence behind it
+- The theme and the evidence behind it
 - Messaging pillars, each with an approved proof point
 - Offers by funnel stage, with the date each one is ready
 - Channel mix and budget, with what each channel promotes and when it starts
 - Timeline, measurement and risks
 
-Two things to get right here, because they're expensive to fix later: the channel budgets must add up to the total, and no channel can start promoting an offer before it's ready. The campaign assistant's `plan` check tests both.
+Two things to get right here, because they are expensive to fix later: the channel budgets must add up to the total, and no channel can start promoting an offer before it is ready. The campaign assistant's `plan` check tests both.
 
 ---
 
-## Step 6: The Core brief
+## Step 6: The core brief
 
-The core brief turns the approved plan into one page that answers what channel owners ask: audience, message, CTA, assets and links, tactics with budget, owner and dates. It's the source of truth every execution brief and every piece of copy traces back to. Keep strategy debate out of it; that happened in the plan.
+The core brief turns the approved plan into one page that answers what channel owners ask: audience, message, call to action, assets and links, tactics with budget, owner and dates. It is the source of truth every execution brief and every piece of copy traces back to. Keep strategy debate out of it; that happened in the plan.
 
 ---
 
-## Step 7: Execution brief
+## Step 7: Execution briefs
 
-Once the theme is locked, brief each channel with the same core message but channel-specific execution guidance:
+Brief each channel with the same core message and channel-specific guidance:
 
 | Channel | What the brief needs |
 |---|---|
-| Paid (LinkedIn, Google, Display) | Funnel stage focus, audience targeting parameters, content format per stage |
+| Paid (LinkedIn, Google, display) | Funnel stage, audience targeting, content format per stage |
 | Content | Pillar content that anchors the theme (whitepaper, report, blog series) |
-| Email / Nurture | Sequence logic: how the theme shows up at different intent stages |
-| ABM | Account-tier personalization plan, vertical-specific messaging variations |
-| Events / Webinars | Speaking angle or co-host strategy aligned to the theme |
+| Email and nurture | Sequence logic: how the message changes by intent stage |
+| ABM | Account tiers, personalization plan, industry variations |
+| Events and webinars | Speaking angle or co-host plan aligned to the theme |
 
-For more on the paid channel execution side, see the [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md) in the B2B Paid Media Planner.
+For the paid channel side, see the [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md) in the B2B Paid Media Planner.
 
 ---
 
 ## Related
 
 - [Theme template](../knowledge/02-brief-templates/campaign-theme-template.md) and [campaign blueprint template](../knowledge/02-brief-templates/campaign-blueprint-template.md): what the assistant fills in
-- [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md): matching channels to funnel stages (step 2, B2B Paid Media Planner)
+- [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md): matching channels to funnel stages (step 5, B2B Paid Media Planner)
 - [Brand + Demand Channel Waterfall](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/brand-demand-channel-waterfall.md): how brand and demand gen work in sequence
 - [Retargeting Strategy](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/retargeting-strategy.md): building the audience layer that connects campaigns
