@@ -4,7 +4,7 @@
 
 ## How the ad groups map to the brief
 
-| Ad group | Theme | Why it's here | Keywords |
+| Ad group | Angle | Why it's here | Keywords |
 |---|---|---|---|
 | Duplicate customer data | The pain | The brief's first pain point: one customer, many records | 5 |
 | Cleanup plan | The offer | People looking for a plan or checklist, which is what the playbook is | 5 |

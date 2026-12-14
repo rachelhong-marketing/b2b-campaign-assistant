@@ -149,8 +149,8 @@ class Plan(unittest.TestCase):
         self.assertIn("channel budgets add up to $130,000", msgs)
 
     def test_missing_theme(self):
-        text = self.PLAN.read_text().replace("- **Theme:** One customer, one record, and it stays that way\n", "")
-        self.assertIn(("GAP", "theme", "missing."), self.check(text))
+        text = self.PLAN.read_text().replace("- **Angle:** One customer, one record, and it stays that way\n", "")
+        self.assertIn(("GAP", "angle", "missing."), self.check(text))
 
 
 if __name__ == "__main__":

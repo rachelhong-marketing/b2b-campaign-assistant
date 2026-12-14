@@ -1,6 +1,6 @@
 # B2B Campaign Planning Framework
 
-A plain order of work for planning a B2B campaign. The idea is simple: gather the inputs first, then choose a theme, then write the plan, then brief the channels. Teams that start with channels or creative often end up with a theme that is either too product-focused or too vague.
+A plain order of work for planning a B2B campaign. The idea is simple: gather the inputs first, then choose an angle, then write the plan, then brief the channels. Teams that start with channels or creative often end up with an angle that is either too product-focused or too vague.
 
 ---
 
@@ -9,11 +9,11 @@ A plain order of work for planning a B2B campaign. The idea is simple: gather th
 ```
 1. Gather inputs (product marketing and brand)
         ↓
-2. Draft 2 or 3 theme options
+2. Draft 2 or 3 angle options
         ↓
 3. Check the options against the evidence
         ↓
-4. Agree the theme with the people who own the decision
+4. Agree the angle with the people who own the decision
         ↓
 5. Write the campaign blueprint
         ↓
@@ -22,7 +22,7 @@ A plain order of work for planning a B2B campaign. The idea is simple: gather th
 7. Write the execution briefs for each channel
 ```
 
-The campaign assistant covers steps 1 to 3 (theme options), 5 (campaign blueprint), 6 (core brief) and 7 (execution briefs). Step 4 stays with people: the assistant prepares the options and the open questions, and the team decides.
+The campaign assistant covers steps 1 to 3 (angle options), 5 (campaign blueprint), 6 (core brief) and 7 (execution briefs). Step 4 stays with people: the assistant prepares the options and the open questions, and the team decides.
 
 ---
 
@@ -41,11 +41,11 @@ The campaign assistant covers steps 1 to 3 (theme options), 5 (campaign blueprin
 - Brand guidelines and tone rules
 - How the company wants to be perceived
 
-Have both on the table before drafting themes. If one is missing, say what the themes will lack.
+Have both on the table before drafting angles. If one is missing, say what the angles will lack.
 
 ---
 
-## Step 2: Theme options
+## Step 2: Angle options
 
 Draft 2 or 3 options, not a long list. For each one, write:
 
@@ -54,7 +54,7 @@ Draft 2 or 3 options, not a long list. For each one, write:
 - How it would change by persona
 - The risks, such as a claim with no proof point
 
-A theme is the idea the whole campaign is organized around. It is not a tagline.
+An angle is the idea the whole campaign is organized around. It is not a tagline.
 
 ## Step 3: Check the options
 
@@ -68,7 +68,7 @@ Check each option against the evidence you have, then recommend one:
 | Channels | Can it run across the planned channels? |
 | Competitors | Does it say something different from what competitors say? |
 
-## Step 4: Agree the theme
+## Step 4: Agree the angle
 
 The team that owns the campaign decides. The assistant gives them the recommendation, the other options and the questions only people can answer.
 
@@ -76,17 +76,17 @@ The team that owns the campaign decides. The assistant gives them the recommenda
 
 ## Account-based marketing (ABM) considerations
 
-If an ABM team is part of the campaign, involve them before the theme is final. The theme should be broad enough to adapt by industry, account or persona, and specific enough that account-level messaging stays consistent. It should also support one-to-one and one-to-few tactics (custom landing pages, direct mail, personalized sequences) as well as broad paid campaigns.
+If an ABM team is part of the campaign, involve them before the angle is final. The angle should be broad enough to adapt by industry, account or persona, and specific enough that account-level messaging stays consistent. It should also support one-to-one and one-to-few tactics (custom landing pages, direct mail, personalized sequences) as well as broad paid campaigns.
 
 ---
 
 ## Step 5: The campaign blueprint
 
-Once the theme is chosen, write the plan that leadership approves. It answers "why this, for whom, with what, and how will we know it worked":
+Once the angle is chosen, write the plan that leadership approves. It answers "why this, for whom, with what, and how will we know it worked":
 
 - Goals and KPIs, through to pipeline
 - Audience priorities: segments, personas, ABM tiers
-- The theme and the evidence behind it
+- The angle and the evidence behind it
 - Messaging pillars, each with an approved proof point
 - Offers by funnel stage, with the date each one is ready
 - Channel mix and budget, with what each channel promotes and when it starts
@@ -109,10 +109,10 @@ Brief each channel with the same core message and channel-specific guidance:
 | Channel | What the brief needs |
 |---|---|
 | Paid (LinkedIn, Google, display) | Funnel stage, audience targeting, content format per stage |
-| Content | Pillar content that anchors the theme (whitepaper, report, blog series) |
+| Content | Pillar content that anchors the angle (whitepaper, report, blog series) |
 | Email and nurture | Sequence logic: how the message changes by intent stage |
 | ABM | Account tiers, personalization plan, industry variations |
-| Events and webinars | Speaking angle or co-host plan aligned to the theme |
+| Events and webinars | Speaking angle or co-host plan aligned to the angle |
 
 For the paid channel side, see the [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md) in the B2B Paid Media Planner.
 
@@ -120,7 +120,7 @@ For the paid channel side, see the [Channel & Content Guide](https://github.com/
 
 ## Related
 
-- [Theme template](../knowledge/02-brief-templates/campaign-theme-template.md) and [campaign blueprint template](../knowledge/02-brief-templates/campaign-blueprint-template.md): what the assistant fills in
+- [Angle template](../knowledge/02-brief-templates/campaign-angle-template.md) and [campaign blueprint template](../knowledge/02-brief-templates/campaign-blueprint-template.md): what the assistant fills in
 - [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md): matching channels to funnel stages (step 5, B2B Paid Media Planner)
 - [Brand + Demand Channel Waterfall](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/brand-demand-channel-waterfall.md): how brand and demand gen work in sequence
 - [Retargeting Strategy](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/retargeting-strategy.md): building the audience layer that connects campaigns

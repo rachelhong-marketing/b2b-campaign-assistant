@@ -1,13 +1,13 @@
-# Example output: campaign theme options
+# Example output: campaign angle options
 
-> What the campaign assistant returns for "Draft campaign theme options for Q3 from our go-to-market plan, brand narrative and customer research." Made-up campaign. It follows [`framework/campaign-planning-framework.md`](../framework/campaign-planning-framework.md) and the [theme template](../knowledge/02-brief-templates/campaign-theme-template.md). Every option traces back to a research finding, a brand pillar and an approved proof point.
+> What the campaign assistant returns for "Draft campaign angle options for Q3 from our go-to-market plan, brand narrative and customer research." Made-up campaign. It follows [`framework/campaign-planning-framework.md`](../framework/campaign-planning-framework.md) and the [angle template](../knowledge/02-brief-templates/campaign-angle-template.md). Every option traces back to a research finding, a brand pillar and an approved proof point.
 
 ## Inputs used
 - **Product marketing:** [H2 go-to-market plan](../knowledge/00-strategy/2026-h2-data-quality-gtm-plan.md), [H1 customer research](../knowledge/00-strategy/customer-research-2026-h1.md)
 - **Brand marketing:** [2026 brand narrative](../knowledge/00-strategy/brand-narrative-2026.md)
-- **Missing inputs:** none for the theme. The ABM team's view of tier 1 accounts isn't in the files; bring it to the team.
+- **Missing inputs:** none for the angle. The ABM team's view of tier 1 accounts isn't in the files; bring it to the team.
 
-## Theme options
+## Angle options
 
 ### Option 1: One customer, one record, and it stays that way
 - **The buyer problem it speaks to:** Buyers treat duplicate records as a one-time cleanup project.

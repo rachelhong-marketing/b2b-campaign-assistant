@@ -16,7 +16,7 @@
 - Exclusions (customers, competitors, job seekers):
 
 ## 4. Keywords
-| Ad group | Theme | Example keywords | Match type |
+| Ad group | Angle | Example keywords | Match type |
 |---|---|---|---|
 
 - Negative keywords:

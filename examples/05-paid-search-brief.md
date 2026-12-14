@@ -20,7 +20,7 @@
 - Exclusions: current customer list; job seekers and students (see negatives)
 
 ## 4. Keywords
-| Ad group | Theme | Example keywords | Match type |
+| Ad group | Angle | Example keywords | Match type |
 |---|---|---|---|
 | Duplicate customer data | The pain | duplicate customer records, customer data deduplication, merge duplicate customer records | Phrase |
 | Cleanup plan | The offer | customer data cleanup, data cleanup plan, data cleanup checklist | Phrase |

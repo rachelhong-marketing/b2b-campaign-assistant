@@ -10,8 +10,8 @@ REQUIRED_FIELDS = ["campaign name", "product", "launch date", "end date", "owner
 REQUIRED_SECTIONS = ["objective", "kpis", "funnel stages", "tactics, budget and owners"]
 
 # A campaign blueprint is checked the same way, with its own fields and a channel budget table.
-PLAN_FIELDS = ["campaign name", "theme", "product", "launch date", "end date", "owner", "total budget"]
-PLAN_SECTIONS = ["goals and kpis", "audience priorities", "theme and why it works", "messaging pillars",
+PLAN_FIELDS = ["campaign name", "angle", "product", "launch date", "end date", "owner", "total budget"]
+PLAN_SECTIONS = ["goals and kpis", "audience priorities", "angle and why it works", "messaging pillars",
                  "offers by funnel stage", "channel mix and budget", "timeline", "measurement"]
 
 

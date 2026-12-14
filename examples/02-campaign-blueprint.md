@@ -1,13 +1,13 @@
 # Example output: campaign blueprint
 
-> What the campaign assistant returns for "Write the Q3 campaign blueprint with Option 1 as the theme." Made-up campaign. Sources: the [theme options](01-campaign-themes.md), the [H2 go-to-market plan](../knowledge/00-strategy/2026-h2-data-quality-gtm-plan.md), the asset abstracts and the brand guidelines. It follows the [campaign blueprint template](../knowledge/02-brief-templates/campaign-blueprint-template.md). Anything not in the sources is marked CONFIRM or MISSING; the plan check result is at the end.
+> What the campaign assistant returns for "Write the Q3 campaign blueprint with Option 1 as the angle." Made-up campaign. Sources: the [angle options](01-campaign-angles.md), the [H2 go-to-market plan](../knowledge/00-strategy/2026-h2-data-quality-gtm-plan.md), the asset abstracts and the brand guidelines. It follows the [campaign blueprint template](../knowledge/02-brief-templates/campaign-blueprint-template.md). Anything not in the sources is marked CONFIRM or MISSING; the plan check result is at the end.
 
 # Campaign blueprint: 2026-Q3 Clean Customer Data
 
 ## Campaign
 
 - **Campaign name:** 2026-Q3 Clean Customer Data
-- **Theme:** One customer, one record, and it stays that way
+- **Angle:** One customer, one record, and it stays that way
 - **Product:** Fernhill Data Quality Platform
 - **Launch date:** 2026-07-01
 - **End date:** 2026-09-30
@@ -30,9 +30,9 @@
 - **Accounts:** the 400-account Q3 target list.
 - **Exclusions:** current customers, late-stage open opportunities, competitors.
 
-## Theme and why it works
+## Angle and why it works
 
-Buyers treat duplicate records as a one-time cleanup project, and in 11 of 18 win/loss interviews the duplicates came back. This theme speaks to that problem. It matches the brand's 2026 direction (from cleanup project to habit) and the one position no competitor owns. It was the best-supported option in the theme review: evidence, proof, audience, channels and competitors.
+Buyers treat duplicate records as a one-time cleanup project, and in 11 of 18 win/loss interviews the duplicates came back. This angle speaks to that problem. It matches the brand's 2026 direction (from cleanup project to habit) and the one position no competitor owns. It was the best-supported option in the angle review: evidence, proof, audience, channels and competitors.
 
 ## Messaging pillars
 
@@ -42,7 +42,7 @@ Buyers treat duplicate records as a one-time cleanup project, and in 11 of 18 wi
 | Merge them | One record per customer, without breaking your reports | Setup in under two weeks |
 | Keep them out | Monitoring and an owner, so duplicates don't come back | Customers cut data cleanup time by 40% [CONFIRM: a proof point about monitoring itself would be stronger] |
 
-For analytics leaders, lead with "your reports disagree because your records do" (theme Option 2).
+For analytics leaders, lead with "your reports disagree because your records do" (angle Option 2).
 
 ## Offers by funnel stage
 

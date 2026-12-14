@@ -5,7 +5,7 @@
 ## Campaign
 
 - **Campaign name:**
-- **Theme:**
+- **Angle:**
 - **Product:**
 - **Launch date:** (YYYY-MM-DD)
 - **End date:** (YYYY-MM-DD)
@@ -21,7 +21,7 @@
 
 Segments, personas (and their role in the deal), ABM tiers, exclusions.
 
-## Theme and why it works
+## Angle and why it works
 
 The buyer problem it speaks to, the evidence, and how it was checked.
 
