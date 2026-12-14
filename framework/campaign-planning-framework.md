@@ -122,5 +122,4 @@ For the paid channel side, see the [Channel & Content Guide](https://github.com/
 
 - [Angle template](../knowledge/02-brief-templates/campaign-angle-template.md) and [campaign blueprint template](../knowledge/02-brief-templates/campaign-blueprint-template.md): what the assistant fills in
 - [Channel & Content Guide](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/channel-and-content-guide.md): matching channels to funnel stages (step 5, B2B Paid Media Planner)
-- [Brand + Demand Channel Waterfall](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/brand-demand-channel-waterfall.md): how brand and demand gen work in sequence
 - [Retargeting Strategy](https://github.com/rachelhong-marketing/b2b-paid-media-planner/blob/main/retargeting/retargeting-strategy.md): building the audience layer that connects campaigns
